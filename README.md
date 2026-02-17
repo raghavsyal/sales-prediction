@@ -3,7 +3,7 @@
 # Project Overview
 This project implements a time-series forecasting model to predict monthly sales based on historical data. The primary goal is to provide accurate sales forecasts that can help in making informed business decisions related to inventory management, resource allocation, and marketing strategies.
 
-The model is built using an XGBoost Regressor, and the performance is evaluated using the R² score and Mean Absolute Error (MAE). The project demonstrates a complete machine learning pipeline from data preprocessing and feature engineering to model training, evaluation, and visualisation.
+The model is built using an XGBoost Regressor, and the performance is evaluated using the adj R² score and Mean Absolute Error (MAE). The project demonstrates a complete machine learning pipeline from data preprocessing and feature engineering to model training, evaluation, and visualisation.
 
 # Features
 1) Data Preprocessing: Handles missing values, removes outliers, and prepares the data for modelling.
